@@ -1,0 +1,41 @@
+[
+    {
+        "Id": "Surya-id",
+        "Email": "surya@test.com",
+        "Gender": "Male",
+        "DateOfBirth": "1996-01-31",
+        "DisplayName": "Surya",
+        "Created": "2023-06-24",
+        "LastActive": "2024-06-21",
+        "Description": "Surya is a powerful and timeless name rooted in Sanskrit, meaning “Sun”. In Indian culture, Surya symbolizes light, energy, life, and wisdom. He is also one of the most revered deities in Hinduism, often referred to as the Sun God — the source of all life and the remover of darkness",
+        "City": "Hyderabad",
+        "Country": "India",
+        "ImageUrl": "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d"
+    },
+    {
+        "Id": "harthi-id",
+        "Email": "harthi@test.com",
+        "Gender": "Female",
+        "DateOfBirth": "1997-06-22",
+        "DisplayName": "Harthi",
+        "Created": "2023-06-24",
+        "LastActive": "2024-06-21",
+        "Description": "The name Harthi is relatively uncommon, and its meaning can vary depending on cultural or linguistic background",
+        "City": "Warngal",
+        "Country": "India",
+        "ImageUrl": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+    },
+    {
+        "Id": "RunRaja-id",
+        "Email": "runRaja@test.com",
+        "Gender": "Male",
+        "DateOfBirth": "1992-02-29",
+        "DisplayName": "Run Raja",
+        "Created": "2023-06-28",
+        "LastActive": "2024-06-21",
+        "Description": "commenly used name for testing",
+        "City": "Warngal",    
+        "Country": "India",
+        "ImageUrl": "https://images.unsplash.com/photo-1552058544-f2b08422138a"
+    }
+]

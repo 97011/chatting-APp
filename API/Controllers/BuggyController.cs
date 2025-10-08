@@ -1,0 +1,35 @@
+using System;
+using CloudinaryDotNet.Actions;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+namespace API.Controllers;
+
+public class BuggyController : BaseApiController
+{
+    [HttpGet("auth")]
+    public IActionResult GetAuth()
+    {
+        return Unauthorized();
+    }
+    [HttpGet("not-found")]
+    public IActionResult GetNotFound()
+    {
+        return NotFound();
+    }
+    [HttpGet("server-error")]
+    public IActionResult GetServerError()
+    {
+        throw new InvalidOperationException("This is a Server Error");
+    }
+    [HttpGet("bad-request")]
+    public IActionResult GetBadRequest()
+    {
+        return BadRequest("This is a Bad Request");
+    }
+    [Authorize(Roles = "Admin")]
+    [HttpGet("admin-secret")]
+    public ActionResult<string> GetSecretAdmin()
+    {
+        return Ok("Only admins should see This");
+    }
+}
